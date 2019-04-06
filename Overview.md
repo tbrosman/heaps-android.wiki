@@ -47,6 +47,8 @@ Copy the contents of bin/pong_app/c to the /out directory in the shell app.
 
 ## Building with Android Studio
 
+(Note: As-is, it is not possible to build the /out directory without either running CMake directly or putting in the necessary gradle plumbing to do the native build. The instructions below are sufficient to build @rtissera's heaps-android-app sub-module.)
+
 * Open the heaps-android directory with Android Studio.
 * Make sure you have an up-to-date NDK (see the section on Tool Versions). Android Studio should prompt you to install an up-to-date SDK if it is missing.
 * Build -> Make Project
