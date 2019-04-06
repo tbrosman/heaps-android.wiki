@@ -47,7 +47,7 @@ Copy the contents of bin/pong_app/c to the /out directory in the shell app.
 
 ## Building with Android Studio
 
-* Open the heaps-android directory with Android Studio. The folder should have a different icon to indicate it is a "project" (e.g. it has a build.gradle).
+* Open the heaps-android directory with Android Studio.
 * Make sure you have an up-to-date NDK (see the section on Tool Versions). Android Studio should prompt you to install an up-to-date SDK if it is missing.
 * Build -> Make Project
 
