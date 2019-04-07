@@ -3,8 +3,17 @@ This is an overview of everything I've encountered so far attempting to get a (H
 # Summary
 
 * Clone the ["shell" app](https://github.com/tbrosman/heaps-android/tree/heaps-android-app-2).
-* Build your Heaps app targeting HashLink with C output and copy the generated C source into the /out subdirectory of the shell app.
-* From Android Studio, open the top-level folder (heaps-android). This contains a CMakeLists.txt targeting sources in /out. Make the project (Build -> Make Project). Gradle calls into CMake to build native sources.
+* Build your Heaps app targeting HashLink with C output and copy the generated C source into the app subdirectory of the shell app (e.g. /out).
+
+From here, there are two possibilities depending on whether you are building /out or the /heaps-android-app sub-module. [heaps-android-app](https://github.com/rtissera/heaps-android-app/) is a native library with a single function and a wrapper Java Activity that loads it. This is basically a mock of what you would see in a real Heaps app (where in a real app the native library would contain your compiled Heaps code).
+
+Building /out (not working in Android Studio yet):
+
+* From Android Studio, open the top-level folder (heaps-android). This contains a CMakeLists.txt targeting sources in /out. Make the project (Build -> Make Project).
+
+Building /heaps-android-app:
+
+* From Android Studio, open /heaps-android-app. This contains a CMakeLists.txt that pulls in dependencies from the top-level directory. Make the project (Build -> Make Project).
 
 # Steps
 
