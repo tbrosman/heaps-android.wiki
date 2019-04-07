@@ -62,7 +62,7 @@ Copy the contents of bin/pong_app/c to the /out directory in the shell app.
 * Make sure you have an up-to-date NDK (see the section on Tool Versions). Android Studio should prompt you to install an up-to-date SDK if it is missing.
 * Build -> Make Project
 
-# Tool Versions
+# Known Working Tool Versions
 
 (Note: The following set of tools/libraries builds, but the app crashes at startup. See https://github.com/tbrosman/heaps-android/issues/1)
 
